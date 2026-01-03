@@ -1,0 +1,17 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "vach-ngan.com - Đồ Thờ Sơn Vũ",
+        "description": "Xưởng sản xuất Bàn thờ Gỗ Gụ Lào và Vách ngăn CNC",
+        "address": "Canh Nậu, Thạch Thất, Hà Nội"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [105.5786, 21.0125]
+      }
+    }
+  ]
+}
